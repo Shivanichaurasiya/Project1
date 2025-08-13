@@ -15,36 +15,77 @@
             margin: 0px;
             padding: 0px;
             box-sizing:border-box;
-            /* overflow-x: hidden; */
+            
            
         }
         body{
              background-color:#d6d6d6; 
-             /* width:1600px; */
+             
              
         }
         .container-fluid{
-            width: 100%;
+           width: 100%;
+            height: auto;
         }
 
 
         .header-top{
-            background-image: url("header-top.jpg");
-            background-repeat: no-repeat;
+            background-image: url("top-rept.jpg");
+            background-repeat: repeat-x;
             background-size: cover;
-            height: 180px;
+            max-height: 180px;
             position: relative;
             width:100%;
+            color:white;
             
+             
         }
-        .header-top h3{
-            margin-left:200px;
-            margin-bottom: 200px;
-            font-size:35px;
-            padding-top: 30px;
-            color: white;
-            
+         .header-top h1 {
+            background-image: url("header-top.jpg");
+            margin-left: 250px;
+            bottom: 60px;
+            height: 600px;
+            background-repeat: no-repeat;
+            border-radius: 20px;
+
         }
+
+        .header {
+            position: relative;
+            background-image: url("header (1).jpg");
+            margin-left: 250px;
+            bottom: 50px;
+            height: 300px;
+            background-repeat: no-repeat;
+            border-radius: 20px;
+
+
+        }
+
+        .header h2 {
+            text-align: start;
+            padding-top: 80px;
+            padding-left: 20px;
+            font-weight: lighter;
+        }
+        .logo {
+
+            font-size: 3.5rem;
+            font-weight: lighter;
+            padding-left: 110px;
+
+
+        }
+
+
+        .logo span {
+            color: black;
+
+
+        }
+
+
+
         .header-top h3 span{
             color: black;
         }
@@ -253,19 +294,34 @@
          }
          .contact-details p{
             font-size: 15px;
-         }   
+         }  
+         .heading{
+            /* background-image: url("top-rept.jpg");
+            background-repeat: repeat;
+            background-position: left top;
+            margin-left: 0px;
+            border: 5px solid black;
+            background-size: contain; */
+            background-image: url("top-rept.jpg");
+            background-repeat: repeat-x;
+            max-height: 180px;
+            position: relative;
+            width: 100%;
+            color: white;
+           
+         } 
     </style>
 </head>
 <body>
-    <div class="container-fluid ">
+    <div class="container">
         <div class="header-top">
-        <h3>Company <span>Name</span></h3>
+       <h3 class="logo">Company <span>Name</span></h3>
     </div>
-     <div class="pre-main">
-    <div class="main">
-        <div class="header-bottom">
-            <h1>Lorem Ipsum is simply dummy text <br>the typesetting industry.</h1>
-
+    <div class="header">
+            <h2>Lorem Ipsum is simply dummy text
+                <br>
+                of the typesetting industry.
+            </h2>
         </div>
         <div class="menu">
             <a href="">Home</a><p style="font-size: 40px; color: white;">|</p>
@@ -288,7 +344,7 @@
                         Lorem Ipsum has been the indusstandard dummy text ever since the 1500s, 
                         when an unknown printer took a galley of type and scrambleto make a type specimen book.
                     </p>
-                    <!-- <p>&nbsp;</p>  -->
+                    
                      <br>
                     <p>
                         It has survived not only five centuries, but also the leap into electronic typesetting, 
